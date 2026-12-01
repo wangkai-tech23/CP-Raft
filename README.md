@@ -1,6 +1,6 @@
 # Optimizing Consistency in Distributed Data Services: The CP-Raft Protocol for High-Performance and Fault-Tolerant Replication
 
-This work has been submitted to IEEE Transactions on Service Computing
+This work has been Published in IEEE Transactions on Service Computing
 
 ## Features
 
